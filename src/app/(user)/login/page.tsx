@@ -1,0 +1,25 @@
+
+import LoginForm from "./LoginForm";
+// import { cookies } from "next/headers";
+// import { redirect } from "next/navigation";
+const LoginPage = async () => {
+    /// im using midlle ware insated of this code 
+//   const cookieStore = await cookies();
+//   const token = cookieStore.get("jwtToken")?.value || "";
+//   if (token) {
+//     redirect("/");
+//   }
+
+  return (
+    <section className="fix-height container mx-auto flex items-center justify-center px-7">
+      <div className="w-full max-w-md bg-white rounded-lg shadow-lg p-6">
+        <h1 className="text-3xl font-bold text-gray-800 mb-6 text-center">
+          Login
+        </h1>
+        <LoginForm />
+      </div>
+    </section>
+  );
+};
+
+export default LoginPage;
